@@ -14,3 +14,21 @@ python scripts/03_train.py
 
 # Adım 5 — Canlı GUI
 python scripts/04_realtime_gui.py --port COM3
+
+
+
+------------------
+
+
+#v2 scriptlerde:
+
+# 1) Ön işleme (yeni)
+python scripts/02_preprocess_v2.py
+
+# 2) Eğitim (yeni)
+python scripts/03_train_v2.py
+
+# 3) Canlı GUI
+python scripts/04_realtime_gui_v2.py --port COM3 --model cnn
+# veya RF ile:
+python scripts/04_realtime_gui_v2.py --port COM3 --model rf
