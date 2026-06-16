@@ -1,3 +1,6 @@
+<img width="819" height="542" alt="image" src="https://github.com/user-attachments/assets/6ea4132d-2aa7-4062-8c29-24d7752f646f" />
+
+
 # 📡 ESP32 WiFi CSI — Human Presence Detection (PoC)
 
 > **Yazar:** Emre Yıldız — Senior IT Specialist  
